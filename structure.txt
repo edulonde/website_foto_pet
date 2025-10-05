@@ -1,0 +1,28 @@
+.
+├── index.html
+├── jsconfig.json
+├── package.json
+├── package-lock.json
+├── public
+│   └── favicon.ico
+├── README.md
+├── src
+│   ├── App.vue
+│   ├── components
+│   │   ├── About.vue
+│   │   ├── Footer.vue
+│   │   ├── FreeGuide.vue
+│   │   ├── Hero.vue
+│   │   ├── Navigation.vue
+│   │   ├── Portfolio.vue
+│   │   └── Services.vue
+│   ├── main.js
+│   ├── router
+│   │   └── index.js
+│   ├── style.css
+│   └── views
+│       └── PortfolioCompleto.vue
+├── structure.txt
+└── vite.config.js
+
+6 directories, 20 files
